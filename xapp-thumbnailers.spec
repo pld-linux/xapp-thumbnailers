@@ -2,22 +2,22 @@
 Summary:	XApp Thumbnailers - a collection of thumbnail generators
 Summary(pl.UTF-8):	XApp Thumbnailers - zbiór generatorów miniaturek
 Name:		xapp-thumbnailers
-Version:	1.2.6
+Version:	1.2.9
 Release:	1
 License:	GPL v3+
 Group:		X11/Applications/Graphics
 #Source0Download: https://github.com/linuxmint/xapp-thumbnailers/tags
 Source0:	https://github.com/linuxmint/xapp-thumbnailers/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	f16a40ca55b6c9967efb527058bb4f13
+# Source0-md5:	7a030966b85e095feeec84da50fa6f5f
 URL:		https://github.com/linuxmint/xapp-thumbnailers
 BuildRequires:	meson >= 0.49.0
 BuildRequires:	ninja >= 1.5
-BuildRequires:	python3 >= 1:3.2
-BuildRequires:	python3-modules >= 1:3.2
+BuildRequires:	python3 >= 1:3.8
+BuildRequires:	python3-modules >= 1:3.8
 BuildRequires:	rpm-pythonprov
 BuildRequires:	rpmbuild(macros) >= 2.042
 # common
-Requires:	python3 >= 1:3.2
+Requires:	python3 >= 1:3.8
 Requires:	python3-pillow
 Requires:	python3-xapps-overrides >= 2.4.2
 # xapp-appimage-thumbnailer
@@ -31,7 +31,7 @@ Requires:	libjxl-tools
 Requires:	python3-eyeD3
 # xapp-raw-thumbnailer
 Requires:	dcraw
-# xapp-vorbiscomment-thumbnailer
+# xapp-aiff-thumbnailer, xapp-vorbiscomment-thumbnailer
 Requires:	python3-mutagen
 BuildArch:	noarch
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
@@ -84,6 +84,7 @@ rm -rf $RPM_BUILD_ROOT
 %files
 %defattr(644,root,root,755)
 %doc README.md debian/changelog
+%attr(755,root,root) %{_bindir}/xapp-aiff-thumbnailer
 %attr(755,root,root) %{_bindir}/xapp-appimage-thumbnailer
 %attr(755,root,root) %{_bindir}/xapp-epub-thumbnailer
 %attr(755,root,root) %{_bindir}/xapp-gimp-thumbnailer
@@ -93,6 +94,7 @@ rm -rf $RPM_BUILD_ROOT
 %attr(755,root,root) %{_bindir}/xapp-raw-thumbnailer
 %attr(755,root,root) %{_bindir}/xapp-vorbiscomment-thumbnailer
 %{py3_sitescriptdir}/XappThumbnailers
+%{_datadir}/thumbnailers/xapp-aiff-thumbnailer.thumbnailer
 %{_datadir}/thumbnailers/xapp-appimage-thumbnailer.thumbnailer
 %{_datadir}/thumbnailers/xapp-epub-thumbnailer.thumbnailer
 %{_datadir}/thumbnailers/xapp-gimp-thumbnailer.thumbnailer
