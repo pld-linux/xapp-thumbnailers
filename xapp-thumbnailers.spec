@@ -2,13 +2,13 @@
 Summary:	XApp Thumbnailers - a collection of thumbnail generators
 Summary(pl.UTF-8):	XApp Thumbnailers - zbiór generatorów miniaturek
 Name:		xapp-thumbnailers
-Version:	1.2.9
+Version:	1.2.10
 Release:	1
 License:	GPL v3+
 Group:		X11/Applications/Graphics
 #Source0Download: https://github.com/linuxmint/xapp-thumbnailers/tags
 Source0:	https://github.com/linuxmint/xapp-thumbnailers/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	7a030966b85e095feeec84da50fa6f5f
+# Source0-md5:	2abe35134849e328190ac71eaa34a6fd
 URL:		https://github.com/linuxmint/xapp-thumbnailers
 BuildRequires:	meson >= 0.49.0
 BuildRequires:	ninja >= 1.5
